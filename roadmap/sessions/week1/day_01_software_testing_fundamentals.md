@@ -153,6 +153,9 @@ A defect does not always cause an observable failure. It may remain hidden until
 | Defect  | Problem in software or work product                   |
 | Failure | Software does not behave as expected during execution |
 
+<img width="867" height="487" alt="image" src="https://github.com/user-attachments/assets/91b87b10-e641-41af-99a4-f3c75956950c" />
+
+
 ## **Part 5 – Practical Exercise: E-commerce End-to-End Testing**
 
 **Goal:** Think like a tester and identify defects at every stage of the customer purchase journey.
