@@ -877,3 +877,5 @@ Use this checklist to evaluate your practical understanding.
 **Today's mastery target:** Without looking at notes, explain why a Promise callback executes before a `setTimeout` callback and demonstrate it with code.
 
 **Next lesson – Week 4 Day 2:** Promise states, `.then()`, `.catch()`, `.finally()` and creating custom Promises. We will also practise handling API success and failure scenarios.
+
+![How await frees the JS thread](await-event-loop.gif)
