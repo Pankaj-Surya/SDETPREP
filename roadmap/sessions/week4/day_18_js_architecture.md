@@ -878,4 +878,4 @@ Use this checklist to evaluate your practical understanding.
 
 **Next lesson – Week 4 Day 2:** Promise states, `.then()`, `.catch()`, `.finally()` and creating custom Promises. We will also practise handling API success and failure scenarios.
 
-![How await frees the JS thread](await-event-loop.gif)
+![How await frees the JS thread](await-macrotask-microtask.gif)
